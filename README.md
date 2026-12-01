@@ -161,3 +161,11 @@ gcc -o jogo Corpo-do-codigo/Parte-Livia.c -lpthread
 | `semaphore.h`   | Semáforos POSIX para sincronização                  |
 | `unistd.h`      | Funções `sleep()` e `usleep()` para temporização    |
 | `locale.h`      | Suporte a caracteres acentuados no terminal         |
+
+---
+
+## Equipe e contato
+
+Trabalho em equipe; o responsável por cada etapa está na tabela [Etapas de Desenvolvimento](#etapas-de-desenvolvimento).
+
+**Pedro Braga de Lima** (etapa 2) · [GitHub](https://github.com/Blima-P) · [LinkedIn](https://www.linkedin.com/in/pedrobragadelima/) · [Portfólio](https://blima-p.github.io/Portfolio/)
